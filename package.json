@@ -1,0 +1,39 @@
+{
+  "name": "@keystonejs/example-projects-blank",
+  "description": "A blank KeystoneJS starter project.",
+  "private": true,
+  "version": "5.0.17",
+  "author": "The KeystoneJS Development Team",
+  "repository": "https://github.com/keystonejs/keystone/tree/master/packages/create-keystone-app/example-projects/blank",
+  "homepage": "https://github.com/keystonejs/keystone",
+  "license": "MIT",
+  "engines": {
+    "node": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development DISABLE_LOGGING=true keystone dev",
+    "build": "cross-env NODE_ENV=production keystone build",
+    "start": "cross-env NODE_ENV=development DISABLE_LOGGING=true node -r esm server --port 8080",
+    "create-tables": "cross-env keystone create-tables"
+  },
+  "dependencies": {
+    "@keystonejs/adapter-mongoose": "^11.0.0",
+    "@keystonejs/app-admin-ui": "^7.3.8",
+    "@keystonejs/app-graphql": "^6.2.0",
+    "@keystonejs/app-static": "^5.2.1",
+    "@keystonejs/auth-password": "^6.0.0",
+    "@keystonejs/email": "^5.2.0",
+    "@keystonejs/file-adapters": "^7.1.1",
+    "@keystonejs/keystone": "^19.0.0",
+    "@keystonejs/list-plugins": "^7.1.5",
+    "connect-mongo": "^3.2.0",
+    "cross-env": "^7.0.3",
+    "esm": "^3.2.25",
+    "express-session": "^1.17.1",
+    "graphql-playground-middleware-express": "^1.7.22",
+    "graphql-subscriptions": "^1.2.0",
+    "mongodb": "^3.6.6",
+    "mongoose": "^5.12.5",
+    "nodemailer": "^6.4.17"
+  }
+}
