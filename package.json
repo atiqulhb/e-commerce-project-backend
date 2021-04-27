@@ -13,7 +13,7 @@
   "scripts": {
     "dev": "cross-env NODE_ENV=development DISABLE_LOGGING=true keystone dev",
     "build": "cross-env NODE_ENV=production keystone build",
-    "start": "cross-env NODE_ENV=development DISABLE_LOGGING=true node -r esm server --port 8080",
+    "start": "cross-env NODE_ENV=production DISABLE_LOGGING=true node -r esm server --port 8080",
     "create-tables": "cross-env keystone create-tables"
   },
   "dependencies": {
